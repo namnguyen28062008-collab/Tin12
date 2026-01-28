@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thực đơn Con Ong</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d71920;
+        }
+
+        table {
+            margin: auto;
+        }
+
+        table img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        td {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: #d71920;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #b31418;
+        }
+
+        form {
+            width: 300px;
+            margin: auto;
+            text-align: left;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"] {
+            background-color: #d71920;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #b31418;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🍗 Con Ong 🍔</h1>
+    <hr>
+
+    <p>
+        Con Ong là chuỗi thức ăn nhanh nổi tiếng với các món gà rán,
+        mì Ý và hamburger thơm ngon, phù hợp với mọi lứa tuổi.
+    </p>
+
+    <h2>Thực đơn nổi bật</h2>
+
+    <table cellpadding="15">
+        <tr>
+            <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoygmgFUDbaJjn1i9aqayMpJgUHrp2WW_xnQ&s"><br>
+                <b>Gà rán giòn cay</b><br>
+                Gà rán đặc trưng Con Ong<br>
+                <b>35.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+
+            <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKHHsT6tVbKKGlnGVDZOqmvEHR2lizIGVBrg&s"><br>
+                <b>Gà sốt cay</b><br>
+                Đậm đà hấp dẫn<br>
+                <b>39.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+
+            <td>
+                <img src="https://jollibee.com.vn/media/catalog/product/cache/11f3e6435b23ab624dc55c2d3fe9479d/m/_/m_jolly_-_6_7-compressed.jpg"><br>
+                <b>Mì Ý Con Ong</b><br>
+                Sốt bò bằm đặc trưng<br>
+                <b>45.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBAypXF4hD_Puu9gsTe7YWx4SJ0UTK7nPLSg&s"><br>
+                <b>Hamburger bò</b><br>
+                Thịt bò thơm ngon<br>
+                <b>30.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+
+            <td>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNyR1V9oMfDepHS53vWAtU0Ut8RBVzZOGazA&s"><br>
+                <b>Khoai tây chiên</b><br>
+                Giòn rụm hấp dẫn<br>
+                <b>20.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+
+            <td>
+                <img src="https://jollibee.com.vn/media/catalog/product/cache/11f3e6435b23ab624dc55c2d3fe9479d/t/h/th_c_u_ng_-_5_6.png"><br>
+                <b>Nước ngọt</b><br>
+                Coca / Pepsi<br>
+                <b>15.000 đ</b><br><br>
+                <button>Mua ngay</button>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Đặt món</h2>
+
+    <form>
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ tên">
+
+        <label>Số điện thoại:</label>
+        <input type="text" placeholder="Nhập số điện thoại">
+
+        <label>Chọn món:</label>
+        <select>
+            <option>Gà rán giòn cay</option>
+            <option>Gà sốt cay</option>
+            <option>Mì Ý Con Ong</option>
+            <option>Hamburger bò</option>
+            <option>Khoai tây chiên</option>
+            <option>Nước ngọt</option>
+        </select>
+
+        <input type="submit" value="Đặt hàng">
+    </form>
+
+    <hr>
+
+</body>
+</html>
